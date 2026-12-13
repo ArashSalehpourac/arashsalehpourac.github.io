@@ -65,7 +65,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin : "arash-salehpour-817b4a280/"
+  linkedin : "arash-salehpour-817b4a280"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -143,7 +143,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :
-og_description           :  # Social media default site image description
+og_description           : "Independent AI researcher working on federated learning, trustworthy AI, cybersecurity and digital health."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

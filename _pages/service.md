@@ -3,7 +3,34 @@ layout: single
 title: "Academic service"
 permalink: /service/
 author_profile: true
+excerpt: "Editorial board membership and academic peer-review activity."
 ---
 
-- Editorial Board Member, Intelligent Translational Medicine (KeAi Publishing / Southern Medical University),
-- Selected journals previously reviewed: Scientific Reports; Ain Shams Engineering Journal; Alexandria Engineering Journal; IET Communications; Physical Communication; Cluster Computing; The Journal of Supercomputing; Journal of Network and Systems Management; Decision Analytics Journal; Journal of Big Data; Discover Artificial Intelligence; International Journal of Communication Systems; Nonlinear Dynamics; Security and Privacy; Computer Networks; Journal of Network and Computer Applications.
+## Editorial board
+
+<div class="academic-highlight"><h3>Intelligent Translational Medicine</h3><p>Editorial Board Member · KeAi Publishing / Southern Medical University</p></div>
+
+## Peer review
+
+<div class="academic-metrics"><div><strong>81</strong><span>Recorded peer reviews</span></div><div><strong>35</strong><span>Publications / grants</span></div></div>
+
+ORCID public record retrieved 3 December 2026, as documented in the Master CV; includes Web of Science-linked activity. [ORCID profile](https://orcid.org/0000-0003-2770-1619).
+
+### Selected journals reviewed
+
+- Scientific Reports
+- Ain Shams Engineering Journal
+- Alexandria Engineering Journal
+- IET Communications
+- Physical Communication
+- Cluster Computing
+- The Journal of Supercomputing
+- Journal of Network and Systems Management
+- Decision Analytics Journal
+- Journal of Big Data
+- Discover Artificial Intelligence
+- International Journal of Communication Systems
+- Nonlinear Dynamics
+- Security and Privacy
+- Computer Networks
+- Journal of Network and Computer Applications
