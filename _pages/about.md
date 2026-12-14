@@ -47,7 +47,7 @@ I hold a PhD in Artificial Intelligence and Robotics from the University of Tabr
 
 ## Academic and open-source activity
 
-I serve on the editorial board of *Intelligent Translational Medicine* (KeAi Publishing / Southern Medical University). I also contribute to the Flower federated learning framework, including a proposed SecAgg+ correctness repair under stage-dependent client dropouts.
+I serve as a Youth Editorial Board Member of *Real-World Data and Regulatory Science* (2026–2028) and as an Editorial Board Member of *Intelligent Translational Medicine* (KeAi Publishing / Southern Medical University). I also contribute to the Flower federated learning framework, including a proposed SecAgg+ correctness repair under stage-dependent client dropouts.
 
 [Academic service](/service/) · [Open-source research](/open-source/)
 
