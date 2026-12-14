@@ -10,7 +10,7 @@ excerpt: "Public academic curriculum vitae of Arash Salehpour."
 
 [Google Scholar](https://scholar.google.com/citations?user=PZfgl4AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0003-2770-1619) · [LinkedIn](https://www.linkedin.com/in/arash-salehpour-817b4a280/) · [GitHub](https://github.com/ArashSalehpourac)
 
-<p class="academic-note">Public academic CV · Source updated 10 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
+<p class="academic-note">Public academic CV · Source updated 14 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
 
 ## Research profile
 
@@ -50,6 +50,8 @@ Federated and distributed learning; non-IID data and client heterogeneity; priva
 
 ## Editorial and peer-review service
 
+Youth Editorial Board Member, *Real-World Data and Regulatory Science* (Hainan Lecheng Institute of Real World Study; ISSN 3051-391X), 14 December 2026 – 13 December 2028. Editorial scope: AI and real-world data methodology, federated learning, synthetic data, privacy-preserving technologies and medical data evaluation.
+
 Editorial Board Member, *Intelligent Translational Medicine* (KeAi Publishing / Southern Medical University).
 
 ORCID record: 81 peer reviews across 35 publications/grants, retrieved 3 December 2026. [Academic service](/service/).
@@ -69,6 +71,7 @@ Laboratory; Computer Game Design.
 Roshdieh Institute of Higher Education: Computer Basics and Programming; Advanced Concepts in Software Engineering; Secure Computing; Computer Workshop; Compiler Design.
 National University of Skill: Fundamentals of Web Programming; Operating Systems Laboratory.
 Editorial and peer-review service
+Youth Editorial Board Member, Real-World Data and Regulatory Science (Hainan Lecheng Institute of Real World Study; ISSN 3051-391X), 14 December 2026 – 13 December 2028.
 Editorial Board Member, Intelligent Translational Medicine (KeAi Publishing / Southern Medical University),
 ORCID public record: 81 peer reviews across 35 publications/grants (retrieved 3 December 2026). The record includes Web of Science-linked activity.
 Selected journals previously reviewed: Scientific Reports; Ain Shams Engineering Journal; Alexandria Engineering Journal; IET Communications; Physical Communication; Cluster Computing; The Journal of Supercomputing; Journal of Network and Systems Management; Decision Analytics Journal; Journal of Big Data; Discover Artificial Intelligence; International Journal of Communication Systems; Nonlinear Dynamics; Security and Privacy; Computer Networks; Journal of Network and Computer Applications.
