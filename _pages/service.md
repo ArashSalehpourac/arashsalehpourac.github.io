@@ -8,6 +8,8 @@ excerpt: "Editorial board membership and academic peer-review activity."
 
 ## Editorial board
 
+<div class="academic-highlight"><h3>Real-World Data and Regulatory Science</h3><p>Youth Editorial Board Member · Hainan Lecheng Institute of Real World Study</p><p>Appointment: 14 December 2026 – 13 December 2028 · ISSN 3051-391X</p><p>Peer review and academic service in AI and real-world data methodology, including federated learning, synthetic data, privacy-preserving technologies and medical data evaluation.</p></div>
+
 <div class="academic-highlight"><h3>Intelligent Translational Medicine</h3><p>Editorial Board Member · KeAi Publishing / Southern Medical University</p></div>
 
 ## Peer review
