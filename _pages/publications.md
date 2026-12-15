@@ -8,7 +8,7 @@ excerpt: "Journal articles, accepted manuscripts, book chapters, proceedings and
 
 <p class="academic-lead">Research outputs in federated learning, trustworthy AI, cybersecurity, digital health and intelligent systems.</p>
 
-<div class="academic-metrics" aria-label="Publication counts"><div><strong>17</strong><span>Journal articles</span></div><div><strong>2</strong><span>Accepted / in press</span></div><div><strong>2</strong><span>Chapters / proceedings</span></div><div><strong>2</strong><span>Preprints</span></div></div>
+<div class="academic-metrics" aria-label="Publication counts"><div><strong>17</strong><span>Journal articles</span></div><div><strong>3</strong><span>Accepted / in press</span></div><div><strong>2</strong><span>Chapters / proceedings</span></div><div><strong>2</strong><span>Preprints</span></div></div>
 
 [Google Scholar](https://scholar.google.com/citations?user=PZfgl4AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0003-2770-1619)
 
@@ -168,6 +168,13 @@ excerpt: "Journal articles, accepted manuscripts, book chapters, proceedings and
   <p class="academic-pub-authors"><strong>Salehpour, A.</strong></p>
   <p class="academic-pub-venue">Spatial Information Research (Springer Nature). Accepted 24 November 2026.</p>
   
+</article>
+
+<article class="academic-publication" id="accepted-3">
+  <p class="academic-pub-type">Accepted / in press · in press</p>
+  <h3>Imbalance-Aware Trustworthy Federated Intrusion Detection for Edge IoT Security: A Survey and Taxonomy</h3>
+  <p class="academic-pub-authors"><strong>Salehpour, A.</strong>, &amp; Souri, A.</p>
+  <p class="academic-pub-venue">International Journal of Pervasive Computing and Communications (Emerald).</p>
 </article>
 
 <h2 id="chapters-proceedings">Book chapters and conference proceedings</h2>
