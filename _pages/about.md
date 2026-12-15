@@ -10,7 +10,7 @@ excerpt: "Independent AI researcher specializing in federated learning, trustwor
 
 I hold a PhD in Artificial Intelligence and Robotics from the University of Tabriz and have university teaching experience in Iran and Türkiye. My doctoral research investigated hierarchical federated learning for class imbalance, integrating distributed synthetic data generation and model training through edge and software-defined networking collaboration.
 
-<div class="academic-metrics" aria-label="Academic profile"><div><strong>17</strong><span>Journal articles</span></div><div><strong>2</strong><span>Accepted articles</span></div><div><strong>81</strong><span>Peer reviews*</span></div></div>
+<div class="academic-metrics" aria-label="Academic profile"><div><strong>17</strong><span>Journal articles</span></div><div><strong>3</strong><span>Accepted articles</span></div><div><strong>81</strong><span>Peer reviews*</span></div></div>
 <p class="academic-note">*ORCID review record as retrieved 3 December 2026, according to the Master CV.</p>
 
 ## Research areas
