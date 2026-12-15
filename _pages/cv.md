@@ -10,7 +10,7 @@ excerpt: "Public academic curriculum vitae of Arash Salehpour."
 
 [Google Scholar](https://scholar.google.com/citations?user=PZfgl4AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0003-2770-1619) · [LinkedIn](https://www.linkedin.com/in/arash-salehpour-817b4a280/) · [GitHub](https://github.com/ArashSalehpourac)
 
-<p class="academic-note">Public academic CV · Source updated 14 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
+<p class="academic-note">Public academic CV · Source updated 15 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
 
 ## Research profile
 
@@ -39,7 +39,7 @@ Federated and distributed learning; non-IID data and client heterogeneity; priva
 
 ## Publications
 
-17 journal articles, 2 accepted/in-press articles, 2 book chapter/conference entries and 2 preprints. [Full publication list](/publications/).
+17 journal articles, 3 accepted/in-press articles, 2 book chapter/conference entries and 2 preprints. [Full publication list](/publications/).
 
 ## Teaching portfolio
 
@@ -79,6 +79,7 @@ Research outputs
 Accepted journal articles / In press
 1. Salehpour, A. (in press). Sustainability Objectives in Polymer Machine Learning: A Critical Review of Integration, Reliability, and Evidence Gaps. International Journal of Complexity in Applied Science and Technology (Inderscience). Accepted 8 December 2026.
 2. Salehpour, A. (in press). Beyond average accessibility: A sensitivity-based diagnosis of service deficits in X-minute cities. Spatial Information Research (Springer Nature). Accepted 24 November 2026.
+3. Salehpour, A., & Souri, A. (in press). Imbalance-Aware Trustworthy Federated Intrusion Detection for Edge IoT Security: A Survey and Taxonomy. International Journal of Pervasive Computing and Communications (Emerald).
 Journal articles
 1. Salehpour, A., Souri, A., Zhou, S., & Li, K. (2027; online 2026). Graph–language synergy in intelligent information systems: A systems-level review of GNN–LLM integration, GraphRAG, and knowledge-grounded reasoning. Computer Standards & Interfaces, 99, 104179. https://doi.org/10.1016/j.csi.2026.104179
 2. Salehpour, A., Balafar, M. A., & Souri, A. (2026). FDCTGAN: Client-local CTGAN-augmented federated learning for imbalanced breast cancer classification. Technology and Health Care. https://doi.org/10.1177/09287329261484379
