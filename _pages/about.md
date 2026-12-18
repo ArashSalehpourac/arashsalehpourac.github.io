@@ -10,7 +10,7 @@ excerpt: "Independent AI researcher specializing in federated learning, trustwor
 
 I hold a PhD in Artificial Intelligence and Robotics from the University of Tabriz and have university teaching experience in Iran and Türkiye. My doctoral research investigated hierarchical federated learning for class imbalance, integrating distributed synthetic data generation and model training through edge and software-defined networking collaboration.
 
-<div class="academic-metrics" aria-label="Academic profile"><div><strong>17</strong><span>Journal articles</span></div><div><strong>3</strong><span>Accepted articles</span></div><div><strong>81</strong><span>Peer reviews*</span></div></div>
+<div class="academic-metrics" aria-label="Academic profile"><div><strong>18</strong><span>Journal articles</span></div><div><strong>3</strong><span>Accepted articles</span></div><div><strong>81</strong><span>Peer reviews*</span></div></div>
 <p class="academic-note">*ORCID review record as retrieved 3 December 2026, according to the Master CV.</p>
 
 ## Research areas
@@ -18,6 +18,14 @@ I hold a PhD in Artificial Intelligence and Robotics from the University of Tabr
 <div class="academic-grid"><section><h3>Federated learning</h3><p>Client heterogeneity, privacy-preserving aggregation and communication-efficient distributed learning.</p></section><section><h3>Trustworthy AI</h3><p>Robust evaluation, calibration, uncertainty, explainability and fairness auditing.</p></section><section><h3>Data-centric AI</h3><p>Synthetic data, class imbalance, feature selection and reproducible experimentation.</p></section><section><h3>Intelligent systems</h3><p>IoT/IoMT security, edge intelligence, digital health and graph–language systems.</p></section></div>
 
 ## Selected research
+
+<article class="academic-publication" id="journal-18">
+  <p class="academic-pub-type">Journal article · 2026 · OnlineFirst</p>
+  <h3><a href="https://journals.sagepub.com/doi/10.1177/09266801261512585">Ensemble-based lightweight feature selection for resource-aware network intrusion detection</a></h3>
+  <p class="academic-pub-authors"><strong>Salehpour, A.</strong> &amp; Souri, A.</p>
+  <p class="academic-pub-venue">Journal of High Speed Networks. First published online 17 December 2026.</p>
+  <a class="academic-link" href="https://journals.sagepub.com/doi/10.1177/09266801261512585">DOI <span aria-hidden="true">↗</span></a>
+</article>
 
 <article class="academic-publication" id="journal-2">
   <p class="academic-pub-type">Journal article · 2026</p>
