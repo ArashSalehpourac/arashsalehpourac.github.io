@@ -8,13 +8,21 @@ excerpt: "Journal articles, accepted manuscripts, book chapters, proceedings and
 
 <p class="academic-lead">Research outputs in federated learning, trustworthy AI, cybersecurity, digital health and intelligent systems.</p>
 
-<div class="academic-metrics" aria-label="Publication counts"><div><strong>17</strong><span>Journal articles</span></div><div><strong>3</strong><span>Accepted / in press</span></div><div><strong>2</strong><span>Chapters / proceedings</span></div><div><strong>2</strong><span>Preprints</span></div></div>
+<div class="academic-metrics" aria-label="Publication counts"><div><strong>18</strong><span>Journal articles</span></div><div><strong>3</strong><span>Accepted / in press</span></div><div><strong>2</strong><span>Chapters / proceedings</span></div><div><strong>2</strong><span>Preprints</span></div></div>
 
 [Google Scholar](https://scholar.google.com/citations?user=PZfgl4AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0003-2770-1619)
 
 **Browse:** [Journal articles](#journal-articles) · [Accepted / in press](#accepted-in-press) · [Chapters and proceedings](#chapters-proceedings) · [Preprints](#preprints)
 
 <h2 id="journal-articles">Journal articles</h2>
+
+<article class="academic-publication" id="journal-18">
+  <p class="academic-pub-type">Journal article · 2026 · OnlineFirst</p>
+  <h3><a href="https://journals.sagepub.com/doi/10.1177/09266801261512585">Ensemble-based lightweight feature selection for resource-aware network intrusion detection</a></h3>
+  <p class="academic-pub-authors"><strong>Salehpour, A.</strong> &amp; Souri, A.</p>
+  <p class="academic-pub-venue">Journal of High Speed Networks. First published online 17 December 2026.</p>
+  <a class="academic-link" href="https://journals.sagepub.com/doi/10.1177/09266801261512585">DOI <span aria-hidden="true">↗</span></a>
+</article>
 
 <article class="academic-publication" id="journal-1">
   <p class="academic-pub-type">Journal article · 2027; online 2026</p>
