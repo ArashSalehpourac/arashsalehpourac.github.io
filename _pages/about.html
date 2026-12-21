@@ -1,0 +1,65 @@
+---
+layout: portfolio
+title: Academic profile
+permalink: /
+excerpt: "Dr. Arash Salehpour is an independent computer engineering researcher working on federated learning, trustworthy AI and the security of connected systems."
+---
+<section class="hero" id="home" aria-labelledby="name">
+  <div class="wrap hero-body">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dash"></span> Independent researcher</p>
+      <h1 id="name">ARASH<br>SALEHPOUR<span>.</span></h1>
+      <p class="hero-lead">Federated learning, trustworthy AI<br class="wide"> and secure networked systems.</p>
+      <div class="actions"><a class="button" href="#research">Explore research <span>↘</span></a><a class="text-link" href="#contact">Get in touch ↗</a></div>
+    </div>
+    <figure class="portrait">
+      <div class="plate">
+        <div class="contours" aria-hidden="true">{% for i in (1..26) %}<i style="--i:{{ i }}"></i>{% endfor %}</div>
+        <div class="photo"><img src="{{ site.author.avatar }}" width="460" height="460" fetchpriority="high" alt="Dr. Arash Salehpour"></div>
+      </div>
+      <figcaption><span>Dr. Arash Salehpour</span><span>PhD · Computer engineering</span></figcaption>
+    </figure>
+  </div>
+  <div class="wrap hero-foot"><span>Artificial intelligence &amp; robotics</span><a href="#about">Scroll to profile ↓</a></div>
+</section>
+<div class="wrap">
+<section class="spread" id="about"><h2>About</h2><div>
+  <p class="statement">How can learning systems remain reliable when data are unevenly distributed and resources are limited?</p>
+  <p>I am a computer engineering researcher working at the intersection of federated learning, trustworthy AI, cybersecurity and data-centric machine learning. I hold a PhD in Artificial Intelligence and Robotics from the University of Tabriz and have taught in Iran and Türkiye.</p>
+  <p>My doctoral research investigated hierarchical federated learning for class imbalance, bringing together distributed synthetic data generation, edge computing and software-defined networking.</p>
+</div></section>
+<section class="spread" id="news"><h2>News</h2><div class="events">
+  <article><time datetime="2026-12-17">17 Dec 2026</time><p>Our work on lightweight feature selection for network intrusion detection appeared online in the <a href="/publications/#journal-18">Journal of High Speed Networks</a>.</p></article>
+  <article><time datetime="2026-12-14">14 Dec 2026</time><p>I joined the Youth Editorial Board of <a href="/service/">Real-World Data and Regulatory Science</a> for the 2026–2028 term.</p></article>
+  <article><time datetime="2026-12-08">08 Dec 2026</time><p>My review of sustainability objectives in polymer machine learning was <a href="/publications/#accepted-1">accepted for publication</a>.</p></article>
+</div></section>
+<section class="spread" id="research"><h2>Research</h2><div id="research-areas">
+  <p class="statement">Learning across distributed data.</p>
+  <dl class="topics"><dt>Federated learning</dt><dd>Client heterogeneity, privacy-preserving aggregation and communication-efficient training.</dd>
+  <dt>Trustworthy AI</dt><dd>Calibration, uncertainty, fairness and the evidence behind model evaluations.</dd>
+  <dt>Data-centric AI</dt><dd>Synthetic data, class imbalance and reproducible experiments in digital health.</dd>
+  <dt>Intelligent systems</dt><dd>IoT and IoMT security, edge intelligence and graph–language systems.</dd></dl>
+  <a class="more" href="/research/">Research themes and doctoral work →</a>
+</div></section>
+</div>
+<section class="papers" id="publications"><div class="wrap spread"><h2>Publications</h2><div id="selected-research">
+  <p class="eyebrow">Selected papers</p>
+  {% include selected-papers.html %}
+  <a class="more" href="/publications/">Browse all publications →</a>
+</div></div></section>
+<div class="wrap">
+<section class="spread" id="teaching"><h2>Teaching</h2><div><p class="statement">Computer engineering in Iran and Türkiye.</p><p>My courses have ranged from Data Structures and Algorithms at University College of Nabi Akram to Internet of Things and Virtualization and Cloud Computing at Haliç University. I have also taught software engineering at Roshdieh Institute of Higher Education and web programming at National University of Skill.</p><a class="more" href="/teaching/">Courses by institution →</a></div></section>
+<section class="spread" id="open-source"><h2>Open-source contributions</h2><div id="academic-and-open-source-activity"><h3>Flower</h3><p>I contributed a proposed correctness repair and regression tests for SecAgg+ in the Flower federated learning framework.</p><a class="more" href="/open-source/">Contribution and upstream records →</a></div></section>
+<section class="spread" id="service"><h2>Academic service</h2><div><h3>Editorial boards and peer review</h3><p>I serve on the Youth Editorial Board of <em>Real-World Data and Regulatory Science</em> and the Editorial Board of <em>Intelligent Translational Medicine</em>. My ORCID record listed 81 peer reviews across 35 publications or grants on 3 December 2026.</p><a class="more" href="/service/">Editorial appointments and reviewing →</a></div></section>
+<section class="spread" id="education"><h2>Education</h2><ol class="timeline">
+<li><small>2023 — 2026</small><h3>PhD, Artificial Intelligence and Robotics</h3><p>University of Tabriz · Faculty of Electrical and Computer Engineering</p></li>
+<li><small>2017</small><h3>MSc, Computer Engineering</h3><p>Software Engineering · Islamic Azad University</p></li>
+<li><small>2013</small><h3>BSc, Computer Engineering</h3><p>Software Engineering · University College of Nabi Akram</p></li>
+</ol></section>
+<section class="spread" id="curriculum-vitae"><h2>Curriculum vitae</h2><div><p>My education, appointments, teaching portfolio, research outputs and technical experience are collected in my academic CV.</p><a class="more" href="/cv/">Read the printable CV →</a></div></section>
+</div>
+<section class="contact" id="contact"><div class="wrap spread"><h2>Contact</h2><div id="collaboration">
+<p class="statement">Research collaborations</p><p>I welcome collaborations in distributed and trustworthy AI, secure machine learning and intelligent networked systems.</p>
+<a class="email" href="mailto:{{ site.author.email }}">{{ site.author.email }} ↗</a>
+<div class="profiles"><a href="{{ site.author.googlescholar }}">Google Scholar ↗</a><a href="{{ site.author.orcid }}">ORCID ↗</a><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn ↗</a><a href="https://github.com/{{ site.author.github }}">GitHub ↗</a></div>
+</div></div></section>

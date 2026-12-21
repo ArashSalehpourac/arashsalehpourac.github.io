@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% capture title %}{% unless page.url == "/" %}{{ page.title }} · {% endunless %}Dr. Arash Salehpour{% if page.url == "/" %} — AI Researcher{% endif %}{% endcapture %}
+  <title>{{ title | escape }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta name="theme-color" content="#101e2d">
+  {% if page.url == "/" %}
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Arash Salehpour","honorificPrefix":"Dr.","url":{{ site.url | jsonify }},"image":{{ site.author.avatar | jsonify }},"sameAs":[{{ site.author.orcid | jsonify }},{{ site.author.googlescholar | jsonify }}]}
+  </script>
+  {% endif %}
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
+  <meta property="og:image" content="{{ site.author.avatar }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/portfolio.js' | relative_url }}"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="signature" href="/#home" aria-label="Arash Salehpour, home"><span class="monogram" aria-hidden="true">AS</span> Arash Salehpour</a>
+  <nav aria-label="Primary"><a href="/#about">About</a><a href="/#research">Research</a><a href="/#publications">Publications</a><a href="/#contact">Contact</a></nav>
+  <div class="tools"><a class="cv-link" href="/cv/">Academic CV <span aria-hidden="true">↗</span></a>
+  <details class="menu"><summary aria-label="Site menu">Menu <span aria-hidden="true">☰</span></summary>
+    <nav aria-label="All sections">
+    {% for item in site.data.sections %}<a href="/#{{ item.id }}">{{ item.title }}</a>{% endfor %}
+    </nav>
+  </details></div>
+</div></header>
+<main id="main">{{ content }}</main>
+<footer><div class="wrap footer-inner"><a class="signature" href="/#home">Arash Salehpour</a><a href="/sitemap/">Sitemap</a><a href="#main">Back to top ↑</a></div></footer>
+</body></html>

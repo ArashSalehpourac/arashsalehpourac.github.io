@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: record
 title: "Publications"
 permalink: /publications/
 author_profile: true
@@ -16,37 +16,13 @@ excerpt: "Journal articles, accepted manuscripts, book chapters, proceedings and
 
 <h2 id="journal-articles">Journal articles</h2>
 
-<article class="academic-publication" id="journal-18">
-  <p class="academic-pub-type">Journal article · 2026 · OnlineFirst</p>
-  <h3><a href="https://journals.sagepub.com/doi/10.1177/09266801261512585">Ensemble-based lightweight feature selection for resource-aware network intrusion detection</a></h3>
-  <p class="academic-pub-authors"><strong>Salehpour, A.</strong> &amp; Souri, A.</p>
-  <p class="academic-pub-venue">Journal of High Speed Networks. First published online 17 December 2026.</p>
-  <a class="academic-link" href="https://journals.sagepub.com/doi/10.1177/09266801261512585">DOI <span aria-hidden="true">↗</span></a>
-</article>
+{% include papers/journal-18.html %}
 
-<article class="academic-publication" id="journal-1">
-  <p class="academic-pub-type">Journal article · 2027; online 2026</p>
-  <h3><a href="https://doi.org/10.1016/j.csi.2026.104179">Graph–language synergy in intelligent information systems: A systems-level review of GNN–LLM integration, GraphRAG, and knowledge-grounded reasoning</a></h3>
-  <p class="academic-pub-authors"><strong>Salehpour, A.</strong>, Souri, A., Zhou, S., &amp; Li, K.</p>
-  <p class="academic-pub-venue">Computer Standards &amp; Interfaces, 99, 104179.</p>
-  <a class="academic-link" href="https://doi.org/10.1016/j.csi.2026.104179">DOI <span aria-hidden="true">↗</span></a>
-</article>
+{% include papers/journal-1.html %}
 
-<article class="academic-publication" id="journal-2">
-  <p class="academic-pub-type">Journal article · 2026</p>
-  <h3><a href="https://doi.org/10.1177/09287329261484379">FDCTGAN: Client-local CTGAN-augmented federated learning for imbalanced breast cancer classification</a></h3>
-  <p class="academic-pub-authors"><strong>Salehpour, A.</strong>, Balafar, M. A., &amp; Souri, A.</p>
-  <p class="academic-pub-venue">Technology and Health Care.</p>
-  <a class="academic-link" href="https://doi.org/10.1177/09287329261484379">DOI <span aria-hidden="true">↗</span></a>
-</article>
+{% include papers/journal-2.html %}
 
-<article class="academic-publication" id="journal-3">
-  <p class="academic-pub-type">Journal article · 2026</p>
-  <h3><a href="https://doi.org/10.1080/1206212X.2026.2731399">Autonomous zero-trust security assurance for multi-domain network slicing: a systematic review of 5G-advanced and 6G research</a></h3>
-  <p class="academic-pub-authors"><strong>Salehpour, A.</strong>, &amp; Souri, A.</p>
-  <p class="academic-pub-venue">International Journal of Computers and Applications.</p>
-  <a class="academic-link" href="https://doi.org/10.1080/1206212X.2026.2731399">DOI <span aria-hidden="true">↗</span></a>
-</article>
+{% include papers/journal-3.html %}
 
 <article class="academic-publication" id="journal-4">
   <p class="academic-pub-type">Journal article · 2026</p>

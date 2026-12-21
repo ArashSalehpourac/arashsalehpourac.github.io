@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: record
 title: "Teaching"
 permalink: /teaching/
 author_profile: true

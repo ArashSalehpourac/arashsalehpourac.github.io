@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: record
 title: "Academic service"
 permalink: /service/
 author_profile: true

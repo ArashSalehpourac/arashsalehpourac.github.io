@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: record
 title: "Open-source research"
 permalink: /open-source/
 author_profile: true

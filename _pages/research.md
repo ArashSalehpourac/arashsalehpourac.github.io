@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: record
 title: "Research"
 permalink: /research/
 author_profile: true
