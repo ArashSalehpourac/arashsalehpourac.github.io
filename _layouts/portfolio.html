@@ -7,7 +7,7 @@
   <title>{{ title | escape }}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <meta name="theme-color" content="#101e2d">
+  <meta name="theme-color" content="#f5f7fa">
   {% if page.url == "/" %}
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Arash Salehpour","honorificPrefix":"Dr.","url":{{ site.url | jsonify }},"image":{{ site.author.avatar | jsonify }},"sameAs":[{{ site.author.orcid | jsonify }},{{ site.author.googlescholar | jsonify }}]}
@@ -17,6 +17,7 @@
   <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
   <meta property="og:image" content="{{ site.author.avatar }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
   <script defer src="{{ '/assets/js/portfolio.js' | relative_url }}"></script>
 </head>
@@ -25,8 +26,8 @@
 <header class="mast"><div class="wrap mast-inner">
   <a class="signature" href="/#home" aria-label="Arash Salehpour, home"><span class="monogram" aria-hidden="true">AS</span> Arash Salehpour</a>
   <nav aria-label="Primary"><a href="/#about">About</a><a href="/#research">Research</a><a href="/#publications">Publications</a><a href="/#contact">Contact</a></nav>
-  <div class="tools"><a class="cv-link" href="/cv/">Academic CV <span aria-hidden="true">↗</span></a>
-  <details class="menu"><summary aria-label="Site menu">Menu <span aria-hidden="true">☰</span></summary>
+  <div class="tools"><a class="cv-link" href="/cv/">View CV <span aria-hidden="true">↗</span></a>
+  <details class="menu"><summary aria-label="Site menu"><span aria-hidden="true">☰</span></summary>
     <nav aria-label="All sections">
     {% for item in site.data.sections %}<a href="/#{{ item.id }}">{{ item.title }}</a>{% endfor %}
     </nav>
