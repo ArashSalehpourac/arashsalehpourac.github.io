@@ -12,6 +12,10 @@ excerpt: "Editorial board membership and academic peer-review activity."
 
 <div class="academic-highlight"><h3>Intelligent Translational Medicine</h3><p>Editorial Board Member · KeAi Publishing / Southern Medical University</p></div>
 
+## Conference program committees
+
+Invited to join the Program Committee for the [43rd Conference on Uncertainty in Artificial Intelligence (UAI 2027)](https://auai.org/uai2027/); onboarding pending.
+
 ## Peer review
 
 <div class="academic-metrics"><div><strong>81</strong><span>Recorded peer reviews</span></div><div><strong>35</strong><span>Publications / grants</span></div></div>
