@@ -91,6 +91,8 @@ A critical analysis of the impact of feature selection and feature engineering o
 
 ## Editorial and peer-review service
 
+Invited to join the Program Committee for the [43rd Conference on Uncertainty in Artificial Intelligence (UAI 2027)](https://auai.org/uai2027/); onboarding pending.
+
 Youth Editorial Board Member, *Real-World Data and Regulatory Science* (Hainan Lecheng Institute of Real World Study; ISSN 3051-391X), 14 December 2026 – 13 December 2028. Editorial scope: AI and real-world data methodology, federated learning, synthetic data, privacy-preserving technologies and medical data evaluation.
 
 Editorial Board Member, *Intelligent Translational Medicine* (KeAi Publishing / Southern Medical University).
