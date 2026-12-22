@@ -16,6 +16,8 @@ excerpt: "Editorial board membership and academic peer-review activity."
 
 Invited to join the Program Committee for the [43rd Conference on Uncertainty in Artificial Intelligence (UAI 2027)](https://auai.org/uai2027/); onboarding pending.
 
+Invited to serve on the Program Committee for the [21st IEEE International Conference on Service-Oriented System Engineering (IEEE SOSE 2027)](https://ieee-cisose-congress.org/2027/sose/); accepted by email, EasyChair activation pending confirmation.
+
 ## Peer review
 
 <div class="academic-metrics"><div><strong>81</strong><span>Recorded peer reviews</span></div><div><strong>35</strong><span>Publications / grants</span></div></div>
