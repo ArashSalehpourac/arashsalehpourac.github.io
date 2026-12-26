@@ -97,6 +97,8 @@ Invited to serve on the Program Committee for the [21st IEEE International Confe
 
 Technical Program Committee Member, [International Conference on Information Technology and Education Technology (ITET 2027)](https://www.itet.net/index.html); membership confirmed by the conference secretariat.
 
+Invited to join the Technical Program Committee for the [2027 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI 2027)](https://ccci.udg.edu/2027/index.php); formal EDAS addition pending.
+
 Youth Editorial Board Member, *Real-World Data and Regulatory Science* (Hainan Lecheng Institute of Real World Study; ISSN 3051-391X), 14 December 2026 – 13 December 2028. Editorial scope: AI and real-world data methodology, federated learning, synthetic data, privacy-preserving technologies and medical data evaluation.
 
 Editorial Board Member, *Intelligent Translational Medicine* (KeAi Publishing / Southern Medical University).
