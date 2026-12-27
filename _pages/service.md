@@ -24,6 +24,8 @@ Invited to join the Technical Program Committee for the [2027 International Conf
 
 Technical Program Committee (TPC), [19th International Conference on Security of Information and Networks (SINCONF 2027)](https://www.sinconf.org/sin2027/committee.html) — invitation accepted; onboarding pending.
 
+Technical Program Committee (TPC), [4th International Summit on Quantum and Artificial Intelligence (SQAI 2027)](https://www.sqai.org/2027/) — invitation accepted; committee finalization pending.
+
 ## Peer review
 
 <div class="academic-metrics"><div><strong>81</strong><span>Recorded peer reviews</span></div><div><strong>35</strong><span>Publications / grants</span></div></div>
