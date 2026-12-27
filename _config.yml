@@ -25,7 +25,7 @@ author:
   avatar : "https://avatars.githubusercontent.com/u/164734606?v=4"
   name : "Dr. Arash Salehpour"
   pronouns         : # example: "she/her"  
-  bio : "Independent researcher | Federated Learning, Trustworthy AI, Cybersecurity"
+  bio : "University of Tabriz affiliation | Federated Learning, Trustworthy AI, Cybersecurity"
   location : 
   employer : 
   uri              : # URL
@@ -143,7 +143,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :
-og_description           : "Independent AI researcher working on federated learning, trustworthy AI, cybersecurity and digital health."
+og_description           : "AI researcher affiliated with the University of Tabriz working on federated learning, trustworthy AI, cybersecurity and digital health."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
