@@ -10,7 +10,7 @@ excerpt: "Public academic curriculum vitae of Arash Salehpour."
 
 [Google Scholar](https://scholar.google.com/citations?user=PZfgl4AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0003-2770-1619) · [LinkedIn](https://www.linkedin.com/in/arash-salehpour-817b4a280/) · [GitHub](https://github.com/ArashSalehpourac)
 
-<p class="academic-note">Public academic CV · Source updated 27 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
+<p class="academic-note">Public academic CV · Source updated 28 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
 
 ## Research profile
 
@@ -91,6 +91,7 @@ A critical analysis of the impact of feature selection and feature engineering o
 
 ## Editorial and peer-review service
 
+Academic Editor, [PLOS ONE](https://journals.plos.org/plosone/) — invitation accepted 28 December 2026; onboarding pending.
 Invited to join the Program Committee for the [43rd Conference on Uncertainty in Artificial Intelligence (UAI 2027)](https://auai.org/uai2027/); onboarding pending.
 
 Invited to serve on the Program Committee for the [21st IEEE International Conference on Service-Oriented System Engineering (IEEE SOSE 2027)](https://ieee-cisose-congress.org/2027/sose/); accepted by email, EasyChair activation pending confirmation.
