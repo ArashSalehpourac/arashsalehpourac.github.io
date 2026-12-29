@@ -91,7 +91,7 @@ A critical analysis of the impact of feature selection and feature engineering o
 
 ## Editorial and peer-review service
 
-Academic Editor, [PLOS ONE](https://journals.plos.org/plosone/) — invitation accepted 28 December 2026; onboarding pending.
+Academic Editor, [PLOS ONE](https://journals.plos.org/plosone/) (29 December 2026–present).
 Invited to join the Program Committee for the [43rd Conference on Uncertainty in Artificial Intelligence (UAI 2027)](https://auai.org/uai2027/); onboarding pending.
 
 Invited to serve on the Program Committee for the [21st IEEE International Conference on Service-Oriented System Engineering (IEEE SOSE 2027)](https://ieee-cisose-congress.org/2027/sose/); accepted by email, EasyChair activation pending confirmation.
