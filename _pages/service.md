@@ -27,6 +27,8 @@ Technical Program Committee (TPC), [19th International Conference on Security of
 
 Technical Program Committee (TPC), [4th International Summit on Quantum and Artificial Intelligence (SQAI 2027)](https://www.sqai.org/2027/) — invitation accepted; committee finalization pending.
 
+Technical Committee (TC) Member, AAIP 2027 — formal membership confirmed by the conference secretariat on 30 December 2026.
+
 ## Peer review
 
 <div class="academic-metrics"><div><strong>81</strong><span>Recorded peer reviews</span></div><div><strong>35</strong><span>Publications / grants</span></div></div>
