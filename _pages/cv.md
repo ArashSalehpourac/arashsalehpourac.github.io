@@ -10,7 +10,7 @@ excerpt: "Public academic curriculum vitae of Arash Salehpour."
 
 [Google Scholar](https://scholar.google.com/citations?user=PZfgl4AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0003-2770-1619) · [LinkedIn](https://www.linkedin.com/in/arash-salehpour-817b4a280/) · [GitHub](https://github.com/ArashSalehpourac)
 
-<p class="academic-note">Public academic CV · Source updated 28 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
+<p class="academic-note">Public academic CV · Source updated 30 December 2026. To save a copy, use your browser's Print → Save as PDF.</p>
 
 ## Research profile
 
@@ -103,6 +103,8 @@ Invited to join the Technical Program Committee for the [2027 International Conf
 Technical Program Committee (TPC), [19th International Conference on Security of Information and Networks (SINCONF 2027)](https://www.sinconf.org/sin2027/committee.html) — invitation accepted; onboarding pending.
 
 Technical Program Committee (TPC), [4th International Summit on Quantum and Artificial Intelligence (SQAI 2027)](https://www.sqai.org/2027/) — invitation accepted; committee finalization pending.
+
+Technical Committee (TC) Member, AAIP 2027 — formal membership confirmed by the conference secretariat on 30 December 2026.
 
 Youth Editorial Board Member, *Real-World Data and Regulatory Science* (Hainan Lecheng Institute of Real World Study; ISSN 3051-391X), 14 December 2026 – 13 December 2028. Editorial scope: AI and real-world data methodology, federated learning, synthetic data, privacy-preserving technologies and medical data evaluation.
 
