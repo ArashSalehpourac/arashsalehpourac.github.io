@@ -1,0 +1,13 @@
+{% assign pid = site.url | append: "/#person" %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":{{ pid | jsonify }},"name":"Arash Salehpour","honorificPrefix":"Dr.","honorificSuffix":"PhD","url":{{ site.url | append: "/" | jsonify }},"image":{{ "/images/arash-portrait-2026.png" | absolute_url | jsonify }},"email":{{ site.author.email | prepend: "mailto:" | jsonify }},"description":{{ site.description | jsonify }},
+"affiliation":{"@type":"CollegeOrUniversity","name":"University of Tabriz"},
+"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Tabriz"},{"@type":"CollegeOrUniversity","name":"Islamic Azad University"},{"@type":"CollegeOrUniversity","name":"University College of Nabi Akram"}],
+"knowsAbout":["Federated learning","Privacy-preserving machine learning","Trustworthy AI","Cybersecurity","Agentic AI","Digital health"],
+"identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0000-0003-2770-1619"},
+"sameAs":[{{ site.author.orcid | jsonify }},{{ site.author.googlescholar | jsonify }},{{ site.author.github | prepend: "https://github.com/" | jsonify }},{{ site.author.linkedin | prepend: "https://www.linkedin.com/in/" | append: "/" | jsonify }}]}
+{% if page.url == "/" %},{"@type":"ProfilePage","url":{{ page.url | absolute_url | jsonify }},"mainEntity":{"@id":{{ pid | jsonify }}}}{% endif %}
+{% if page.url == "/publications/" %},{"@type":"CollectionPage","url":{{ page.url | absolute_url | jsonify }},"about":{"@id":{{ pid | jsonify }}},"hasPart":[{% assign first = true %}{% for p in site.data.publications %}{% if p.url and p.kind != "preprint" %}{% unless first %},{% endunless %}{% assign first = false %}{"@type":"{% if p.kind == 'chapter' %}Chapter{% else %}ScholarlyArticle{% endif %}","name":{{ p.title | jsonify }},"url":{{ p.url | jsonify }},"author":{"@id":{{ pid | jsonify }}}}{% endif %}{% endfor %}]}{% endif %}
+]}
+</script>

@@ -2,41 +2,22 @@
 layout: record
 title: "Research"
 permalink: /research/
+lead: "My research investigates the reliability, privacy and efficiency of learning systems operating with heterogeneous data and constrained resources."
 author_profile: true
 excerpt: "Research themes and doctoral research in federated learning, trustworthy AI and networked systems."
 ---
 
-<p class="academic-lead">My research investigates the reliability, privacy and efficiency of learning systems operating with heterogeneous data and constrained resources.</p>
-
-## Federated and distributed learning
-
-Non-IID data, client heterogeneity, secure aggregation, differential privacy, hierarchical architectures and communication efficiency.
-
-**Related work:** [FDCTGAN](/publications/#journal-2) · [Flower contribution](/open-source/)
-
-## Trustworthy AI and robust evaluation
-
-Calibration, uncertainty, explainability, fairness auditing and evaluation reliability, including systematic auditing of LLM evaluations.
-
-**Related work:** [LLM serving evaluation audit](/publications/#preprint-1) (preprint)
-
-## Data-centric machine learning and digital health
-
-Synthetic-data augmentation, class imbalance, feature engineering and reproducible evaluation of diagnostic learning methods.
-
-**Related work:** [Breast cancer diagnosis with synthetic data](/publications/#journal-6) · [FDCTGAN](/publications/#journal-2)
-
-## Secure networked and edge systems
-
-Intrusion detection for IoT/IoMT, edge computing, software-defined networking, and AI-enabled orchestration for 5G/6G networks.
-
-**Related work:** [Zero-trust network slicing](/publications/#journal-3) · [Resource-constrained IoMT security](/publications/#journal-5)
-
-## Graph–language systems
-
-Graph neural networks, large language models, GraphRAG and knowledge-grounded reasoning for intelligent information systems.
-
-**Related work:** [Graph–language synergy](/publications/#journal-1)
+{% for area in site.data.research %}
+<section class="theme-block" id="{{ area.key }}">
+<h2>{{ area.name }}</h2>
+<p>{{ area.summary }}</p>
+<h3>Related work</h3>
+<ul>
+{% for p in site.data.publications %}{% if p.topics contains area.key %}<li><a href="{{ '/publications/' | relative_url }}#{{ p.id }}">{{ p.title }}</a>{% if p.kind == "preprint" %} (preprint, {{ p.year }}){% elsif p.kind == "accepted" %} (in press){% elsif p.id == "journal-1" %} (online 2026){% else %} ({{ p.year }}){% endif %}</li>
+{% endif %}{% endfor %}{% if area.key == "federated" %}<li><a href="{{ '/open-source/' | relative_url }}">Flower SecAgg+ contribution</a> (open source)</li>{% endif %}
+</ul>
+</section>
+{% endfor %}
 
 ## Doctoral research
 

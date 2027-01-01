@@ -1,0 +1,9 @@
+{% for g in site.data.committees %}
+<div class="role-group">
+  <{{ include.h }}>{{ g.group }}</{{ include.h }}>
+  <ul class="roles">
+    {% for c in g.items %}<li><p class="role-name">{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</p><p>{{ c.role }}. {{ c.note }}</p></li>
+    {% endfor %}
+  </ul>
+</div>
+{% endfor %}

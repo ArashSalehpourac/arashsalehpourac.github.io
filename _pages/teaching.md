@@ -10,7 +10,7 @@ University-level teaching experience in computer engineering, software engineeri
 
 ## Haliç University
 
-- cybersecurity and computing
+- Cybersecurity and computing
 - Internet of Things
 - Virtualization and Cloud Computing
 
