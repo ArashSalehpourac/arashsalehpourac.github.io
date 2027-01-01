@@ -1,0 +1,33 @@
+---
+layout: record
+title: "Publications"
+permalink: /publications/
+lead: "Research outputs in federated learning, trustworthy AI, cybersecurity, digital health and intelligent systems."
+excerpt: "Journal articles, accepted manuscripts, book chapters, proceedings and preprints by Arash Salehpour."
+---
+{% assign journal = site.data.publications | where: "kind", "journal" %}{% assign accepted = site.data.publications | where: "kind", "accepted" %}{% assign chapter = site.data.publications | where: "kind", "chapter" %}{% assign preprint = site.data.publications | where: "kind", "preprint" %}
+<p>{{ journal.size }} journal articles, {{ accepted.size }} accepted or in press, {{ chapter.size }} book chapter and proceedings entries, and {{ preprint.size }} preprints. Also on <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.orcid }}">ORCID</a>.</p>
+<nav class="jump" aria-label="Publication types"><a href="#journal-articles">Journal articles</a> <a href="#accepted-in-press">Accepted, in press</a> <a href="#chapters-proceedings">Chapters and proceedings</a> <a href="#preprints">Preprints</a></nav>
+<div class="filter" role="group" aria-label="Filter by research theme" hidden>
+  <button type="button" data-filter="" aria-pressed="true">All themes</button>
+  {% for a in site.data.research %}<button type="button" data-filter="{{ a.key }}" aria-pressed="false">{{ a.name }}</button>{% endfor %}
+</div>
+<p class="filter-count" role="status"></p>
+<section class="pub-section">
+<h2 id="journal-articles">Journal articles</h2>
+{% for pub in journal %}{% assign h = "h3" %}{% include publication.html %}{% endfor %}
+</section>
+<section class="pub-section">
+<h2 id="accepted-in-press">Accepted, in press</h2>
+{% for pub in accepted %}{% assign h = "h3" %}{% include publication.html %}{% endfor %}
+</section>
+<section class="pub-section">
+<h2 id="chapters-proceedings">Book chapters and conference proceedings</h2>
+{% for pub in chapter %}{% assign h = "h3" %}{% include publication.html %}{% endfor %}
+</section>
+<section class="pub-section">
+<h2 id="preprints">Preprints</h2>
+<p>These works are not peer-reviewed journal publications.</p>
+{% for pub in preprint %}{% assign h = "h3" %}{% include publication.html %}{% endfor %}
+</section>
+<p class="note">Status as of 10 December 2026. Publisher links provide the latest records.</p>

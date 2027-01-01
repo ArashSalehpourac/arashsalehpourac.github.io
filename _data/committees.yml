@@ -1,0 +1,39 @@
+# Wording records the exact status of each role. Update the group when a status changes.
+- group: Confirmed memberships
+  items:
+    - name: AAIP 2027
+      short: AAIP 2027
+      role: Technical Committee (TC) Member
+      note: Formal membership confirmed by the conference secretariat on 30 December 2026.
+    - name: International Conference on Information Technology and Education Technology (ITET 2027)
+      short: ITET 2027
+      url: https://www.itet.net/index.html
+      role: Technical Program Committee Member
+      note: Membership confirmed by the conference secretariat.
+- group: Accepted, onboarding pending
+  items:
+    - name: 21st IEEE International Conference on Service-Oriented System Engineering (IEEE SOSE 2027)
+      short: IEEE SOSE 2027
+      url: https://ieee-cisose-congress.org/2027/sose/
+      role: Program Committee
+      note: Accepted by email; EasyChair activation pending confirmation.
+    - name: 19th International Conference on Security of Information and Networks (SINCONF 2027)
+      short: SINCONF 2027
+      url: https://www.sinconf.org/sin2027/committee.html
+      role: Technical Program Committee
+      note: Invitation accepted; onboarding pending.
+    - name: 4th International Summit on Quantum and Artificial Intelligence (SQAI 2027)
+      short: SQAI 2027
+      url: https://www.sqai.org/2027/
+      role: Technical Program Committee
+      note: Invitation accepted; committee finalization pending.
+- group: Invitations pending
+  items:
+    - name: 43rd Conference on Uncertainty in Artificial Intelligence (UAI 2027)
+      url: https://auai.org/uai2027/
+      role: Program Committee
+      note: Invited to join; onboarding pending.
+    - name: 2027 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI 2027)
+      url: https://ccci.udg.edu/2027/index.php
+      role: Technical Program Committee
+      note: Invited to join; formal EDAS addition pending.

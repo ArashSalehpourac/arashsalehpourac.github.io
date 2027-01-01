@@ -1,0 +1,6 @@
+<article class="pub" id="{{ pub.id }}" data-topics="{{ pub.topics | join: ' ' }}">
+  <{{ h }} class="pub-title">{% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</{{ h }}>
+  {% if pub.authors %}<p class="pub-authors">{{ pub.authors | replace: "Salehpour, A.", "<strong>Salehpour, A.</strong>" | replace: " & ", " &amp; " }}</p>{% endif %}
+  <p class="pub-venue">{{ pub.venue | replace: "&", "&amp;" }}</p>
+  <p class="pub-meta"><span>{{ pub.status | replace: " · ", ", " }}</span>{% if pub.url %}<a href="{{ pub.url }}" aria-label="{{ pub.link_label }}: {{ pub.title | escape }}">{{ pub.link_label }}</a>{% endif %}</p>
+</article>

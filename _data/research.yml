@@ -1,0 +1,21 @@
+# Research themes. "key" matches the topics list in publications.yml.
+- key: federated
+  evidence: "journal-2,accepted-3"
+  name: Federated and privacy-preserving learning
+  summary: Non-IID data, client heterogeneity, secure aggregation, differential privacy, hierarchical architectures and communication efficiency.
+- key: trustworthy
+  evidence: "preprint-1,accepted-1"
+  name: Trustworthy AI and evaluation
+  summary: Calibration, uncertainty, explainability, fairness auditing and the evidence behind model evaluations, including LLM evaluations.
+- key: security
+  evidence: "journal-18,journal-3"
+  name: Cybersecurity for networked systems
+  summary: Intrusion detection for IoT, IoMT and vehicular networks, edge computing, software-defined networking and 5G/6G assurance.
+- key: health
+  evidence: "journal-6,journal-5"
+  name: Digital health
+  summary: Synthetic-data augmentation, class imbalance, feature engineering and reproducible evaluation of diagnostic learning methods.
+- key: graph-agentic
+  evidence: "journal-1"
+  name: Graph–language and agentic AI
+  summary: Graph neural networks, large language models, GraphRAG, knowledge-grounded reasoning and agentic AI systems.
