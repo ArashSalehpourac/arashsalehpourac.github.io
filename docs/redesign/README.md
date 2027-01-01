@@ -1,6 +1,6 @@
 # Academic portfolio redesign
 
-Branch `claude/academic-redesign`. Not merged or deployed. Screenshots: `before/` and `after/`.
+Developed on `claude/academic-redesign`; approved by the site owner. Screenshots: `before/` and `after/`.
 
 ## Audit of the previous site
 The audit used a local build of `master`. The live text of the seven main pages was later checked and matches it.
