@@ -3,36 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% capture title %}{% unless page.url == "/" %}{{ page.title }} · {% endunless %}Dr. Arash Salehpour{% if page.url == "/" %} — AI Researcher{% endif %}{% endcapture %}
+  {% capture title %}{% if page.url == "/" %}Arash Salehpour, PhD | Federated learning, trustworthy AI, cybersecurity{% else %}{{ page.title }} | Arash Salehpour, PhD{% endif %}{% endcapture %}
+  {% assign desc = page.excerpt | default: site.description | strip_html | strip_newlines %}
   <title>{{ title | escape }}</title>
-  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
+  <meta name="description" content="{{ desc | escape }}">
+  <meta name="author" content="Arash Salehpour">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <meta name="theme-color" content="#f5f7fa">
-  {% if page.url == "/" %}
-  <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Person","name":"Arash Salehpour","honorificPrefix":"Dr.","url":{{ site.url | jsonify }},"image":{{ site.author.avatar | jsonify }},"sameAs":[{{ site.author.orcid | jsonify }},{{ site.author.googlescholar | jsonify }}]}
-  </script>
-  {% endif %}
+  {% if page.url == "/404.html" %}<meta name="robots" content="noindex">{% endif %}
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1719" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="{% if page.url == '/' %}profile{% else %}website{% endif %}">
+  <meta property="og:site_name" content="Arash Salehpour, PhD">
   <meta property="og:title" content="{{ title | escape }}">
-  <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
-  <meta property="og:image" content="{{ site.author.avatar }}">
+  <meta property="og:description" content="{{ desc | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
-  <script defer src="{{ '/assets/js/portfolio.js' | relative_url }}"></script>
+  <meta property="og:image" content="{{ '/images/og-card.png' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arash Salehpour, PhD: federated learning, trustworthy AI and cybersecurity">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon-as.svg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="Arash Salehpour" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/source-serif-4-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/source-sans-3-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script defer src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  {% include jsonld.html %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="mast"><div class="wrap mast-inner">
-  <a class="signature" href="/#home" aria-label="Arash Salehpour, home"><span class="monogram" aria-hidden="true">AS</span> Arash Salehpour</a>
-  <nav aria-label="Primary"><a href="/#about">About</a><a href="/#research">Research</a><a href="/#publications">Publications</a><a href="/#contact">Contact</a></nav>
-  <div class="tools"><a class="cv-link" href="/cv/">View CV <span aria-hidden="true">↗</span></a>
-  <details class="menu"><summary aria-label="Site menu"><span aria-hidden="true">☰</span></summary>
-    <nav aria-label="All sections">
-    {% for item in site.data.sections %}<a href="/#{{ item.id }}">{{ item.title }}</a>{% endfor %}
+{% assign nav = "Research,/research/|Publications,/publications/|Open source,/open-source/|Teaching,/teaching/|Service,/service/|CV,/cv/" | split: "|" %}
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="signature" href="{{ '/' | relative_url }}">Arash Salehpour</a>
+    <nav class="primary" aria-label="Primary">
+      {% for i in nav %}{% assign n = i | split: "," %}<a href="{{ n[1] | relative_url }}"{% if page.url == n[1] %} aria-current="page"{% endif %}>{{ n[0] }}</a>
+      {% endfor %}<a href="{{ '/#contact' | relative_url }}">Contact</a>
     </nav>
-  </details></div>
-</div></header>
-<main id="main">{{ content }}</main>
-<footer><div class="wrap footer-inner"><a class="signature" href="/#home">Arash Salehpour</a><a href="/sitemap/">Sitemap</a><a href="#main">Back to top ↑</a></div></footer>
-</body></html>
+    <button class="theme" type="button" hidden aria-label="Switch to dark theme">Dark</button>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Menu">
+        {% for i in nav %}{% assign n = i | split: "," %}<a href="{{ n[1] | relative_url }}"{% if page.url == n[1] %} aria-current="page"{% endif %}>{{ n[0] }}</a>
+        {% endfor %}<a href="{{ '/#contact' | relative_url }}">Contact</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main" tabindex="-1">{{ content }}</main>
+<footer>
+  <div class="wrap footer-inner">
+    <p>Arash Salehpour, PhD. University of Tabriz affiliation.</p>
+    {% include profiles.html %}
+    <p class="footer-links"><a href="{{ '/sitemap/' | relative_url }}">Sitemap</a> <a href="{{ '/terms/' | relative_url }}">Terms</a> <a href="#main">Back to top</a></p>
+  </div>
+</footer>
+</body>
+</html>
