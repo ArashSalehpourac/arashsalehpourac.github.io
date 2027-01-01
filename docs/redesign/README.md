@@ -3,7 +3,7 @@
 Branch `claude/academic-redesign`. Not merged or deployed. Screenshots: `before/` and `after/`.
 
 ## Audit of the previous site
-The audit used a local build of `master`; the live host was blocked by the build environment's network rules.
+The audit used a local build of `master`. The live text of the seven main pages was later checked and matches it.
 - The homepage portrait was a 2 MB PNG: mobile Lighthouse Performance 75, LCP 11.6 s.
 - Teaching, Open source, Service and CV were reachable on desktop only through an icon menu.
 - Ten numbered sections, with committee roles absent from the homepage and no link from research themes to papers.
@@ -36,8 +36,7 @@ The audit used a local build of `master`; the live host was blocked by the build
 - Independent design review before fixes: 27/40. Its main findings were addressed; it was not re-scored.
 
 ## Limitations
-- External links and DOIs were not verified: those hosts were blocked.
-- The live site was not inspected, so it may differ from `master`.
+- All 16 DOIs resolve in Crossref with matching titles (authors and venues were not compared). Other external links (publishers, conferences, profiles) were not tested.
 - No manual screen-reader test and no field Core Web Vitals.
 - No teaching-supervision section: the repository holds no verified supervision record.
 - No per-paper landing pages, so no Google Scholar `citation_*` tags.
