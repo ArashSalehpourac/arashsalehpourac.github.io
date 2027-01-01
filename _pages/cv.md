@@ -12,7 +12,7 @@ excerpt: "Public academic curriculum vitae of Arash Salehpour."
 
 <div class="actions cv-actions"><a class="button" href="/assets/cv/Arash-Salehpour-CV.pdf" download>Download CV (PDF)</a></div>
 
-<p class="note">Public academic CV. Source updated 30 December 2026.</p>
+<p class="note">Public academic CV. Updated 31 December 2026.</p>
 
 ## Research profile
 
@@ -43,7 +43,7 @@ Current research themes include communication-efficient federated learning, unce
 
 ## Publications
 
-18 journal articles, 3 accepted/in-press articles, 2 book chapter/conference entries and 2 preprints. [Full publication list](/publications/).
+18 journal articles, 3 accepted/in-press articles, 2 book chapter/conference entries and 3 preprints. [Full publication list](/publications/).
 
 ### Accepted journal articles / In press
 
@@ -54,7 +54,7 @@ Current research themes include communication-efficient federated learning, unce
 ### Journal articles
 
 
-1. Salehpour, A., & Souri, A. (2026). Ensemble-based lightweight feature selection for resource-aware network intrusion detection. Journal of High Speed Networks. OnlineFirst, 17 December 2026. <https://journals.sagepub.com/doi/10.1177/09266801261512585>
+1. Salehpour, A., & Souri, A. (2026). Ensemble-based lightweight feature selection for resource-aware network intrusion detection. Journal of High Speed Networks. OnlineFirst, 17 December 2026. <https://doi.org/10.1177/09266801261512585>
 2. Salehpour, A., Souri, A., Zhou, S., & Li, K. (2027; online 2026). Graph–language synergy in intelligent information systems: A systems-level review of GNN–LLM integration, GraphRAG, and knowledge-grounded reasoning. Computer Standards & Interfaces, 99, 104179. <https://doi.org/10.1016/j.csi.2026.104179>
 3. Salehpour, A., Balafar, M. A., & Souri, A. (2026). FDCTGAN: Client-local CTGAN-augmented federated learning for imbalanced breast cancer classification. Technology and Health Care. <https://doi.org/10.1177/09287329261484379>
 4. Salehpour, A., & Souri, A. (2026). Autonomous zero-trust security assurance for multi-domain network slicing: a systematic review of 5G-advanced and 6G research. International Journal of Computers and Applications. <https://doi.org/10.1080/1206212X.2026.2731399>
@@ -80,6 +80,8 @@ Current research themes include communication-efficient federated learning, unce
 
 ### Preprints and ongoing work (not peer-reviewed publications)
 
+Salehpour, A. (2026). When Do Transformers Learn to Compose? Task-Graph Connectivity and Chain-of-Thought as Gauge Fixing. Preprints.org. Preprint, not peer reviewed; posted 31 December 2026. <https://www.preprints.org/manuscript/202612.3553>
+
 Do headline claims match the evidence? A systematic audit of peer-reviewed journal evaluations of LLM serving (2026). Preprints.org. <https://www.preprints.org/manuscript/202610.3141>
 
 A critical analysis of the impact of feature selection and feature engineering on credit risk assessment using machine learning techniques: a systematic review (2025). SSRN. <https://doi.org/10.2139/ssrn.5183264> (listed in prior CV).
@@ -94,19 +96,20 @@ A critical analysis of the impact of feature selection and feature engineering o
 ## Editorial and peer-review service
 
 Academic Editor, [PLOS ONE](https://journals.plos.org/plosone/) (29 December 2026–present).
+
 Invited to join the Program Committee for the [43rd Conference on Uncertainty in Artificial Intelligence (UAI 2027)](https://auai.org/uai2027/); onboarding pending.
 
 Invited to serve on the Program Committee for the [21st IEEE International Conference on Service-Oriented System Engineering (IEEE SOSE 2027)](https://ieee-cisose-congress.org/2027/sose/); accepted by email, EasyChair activation pending confirmation.
 
 Technical Program Committee Member, [International Conference on Information Technology and Education Technology (ITET 2027)](https://www.itet.net/index.html); membership confirmed by the conference secretariat.
 
-Invited to join the Technical Program Committee for the [2027 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI 2027)](https://ccci.udg.edu/2027/index.php); formal EDAS addition pending.
+Invited to join the Technical Program Committee for the [2027 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI 2027)](https://ccci.udg.edu/2027/index.php); EDAS registration completed, committee onboarding pending.
 
 Technical Program Committee (TPC), [19th International Conference on Security of Information and Networks (SINCONF 2027)](https://www.sinconf.org/sin2027/committee.html) — invitation accepted; onboarding pending.
 
 Technical Program Committee (TPC), [4th International Summit on Quantum and Artificial Intelligence (SQAI 2027)](https://www.sqai.org/2027/) — invitation accepted; committee finalization pending.
 
-Technical Committee (TC) Member, AAIP 2027 — formal membership confirmed by the conference secretariat on 30 December 2026.
+Technical Committee (TC) Member, 5th Asia Conference on Advances in Image Processing (AAIP 2027), Shanghai, China, 25–27 June 2027 — formal membership confirmed by the conference secretariat on 30 December 2026.
 
 Youth Editorial Board Member, *Real-World Data and Regulatory Science* (Hainan Lecheng Institute of Real World Study; ISSN 3051-391X), 14 December 2026 – 13 December 2028. Editorial scope: AI and real-world data methodology, federated learning, synthetic data, privacy-preserving technologies and medical data evaluation.
 

@@ -1,7 +1,7 @@
 # Wording records the exact status of each role. Update the group when a status changes.
 - group: Confirmed memberships
   items:
-    - name: AAIP 2027
+    - name: 5th Asia Conference on Advances in Image Processing (AAIP 2027), Shanghai, China, 25–27 June 2027
       short: AAIP 2027
       role: Technical Committee (TC) Member
       note: Formal membership confirmed by the conference secretariat on 30 December 2026.
@@ -36,4 +36,4 @@
     - name: 2027 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI 2027)
       url: https://ccci.udg.edu/2027/index.php
       role: Technical Program Committee
-      note: Invited to join; formal EDAS addition pending.
+      note: Invited to join; EDAS registration completed, committee onboarding pending.

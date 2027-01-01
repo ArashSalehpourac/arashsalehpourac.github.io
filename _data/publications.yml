@@ -208,6 +208,16 @@
   authors: "Salehpour, A., Etemad, M., & Mokhtari Nazarlu, M."
   venue: "In Informatics Engineering and Information Science (ICIEIS 2011), Communications in Computer and Information Science, 254, 449–460. Springer. WoS accession: WOS:000310937500037."
   year: 2011
+- id: "preprint-3"
+  kind: "preprint"
+  status: "Preprint, not peer reviewed, 2026"
+  title: "When Do Transformers Learn to Compose? Task-Graph Connectivity and Chain-of-Thought as Gauge Fixing"
+  authors: "Salehpour, A."
+  venue: "Preprints.org. Posted 31 December 2026."
+  url: "https://www.preprints.org/manuscript/202612.3553"
+  link_label: "Preprint"
+  year: 2026
+  topics: ["graph-agentic"]
 - id: "preprint-1"
   kind: "preprint"
   status: "Preprint · not peer reviewed · 2026"
